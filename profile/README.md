@@ -4,7 +4,7 @@
 
 [Website](https://olyren.consulting) · [Contact](mailto:olyren@proton.me)
 
-Olyren Consulting LLC helps founders form and maintain companies across the USA, Canada, UK, and Mexico. We handle paperwork and compliance mechanics so clients can focus on building.
+We help founders form and maintain companies across the USA, UK, HK and more. We handle paperwork and compliance mechanics so clients can focus on building.
 
 ## Services
 
